@@ -1,0 +1,10 @@
+﻿using System;
+using UnityEngine;
+
+namespace ULTRAKILL.Portal
+{
+	// Token: 0x0200071E RID: 1822
+	public class PortalAwareRendererIgnore : MonoBehaviour
+	{
+	}
+}
